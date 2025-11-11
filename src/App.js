@@ -1,25 +1,36 @@
-import logo from './logo.svg';
 import './App.css';
+import React from 'react';
 
-function App() {
+import image from ".images/b432e3a121bc8f87e20c2dfdf666f310.0000000.jpg"
+
+function WelcomeCard () {
+  let userName = "ashik";
+  console.log("React app started");
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
+    <div className="d-flex justify-content-center align-items-center bg-light">
+      <div className="card text-center p-4 shadow" style={{ width: '400px',height:'600px' }}>
+        <h2 style={{ color: '#007bff', fontWeight: 'bold' }}>
+          Welcome to React Learning, {userName}
+        </h2>
+        <img
+          src={image}
+          alt="Internal"
+          className="img-fluid my-3"
+          style={{ width: '300px' }}
+        />
+        <img
+          src="https://tse3.mm.bing.net/th/id/OIP.U_VJuupQohwnzXcKMztqWgHaEo?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+          alt="External"
+          className="img-fluid mb-3"
+          style={{ width: '300px' }}
+        />
+        <p className="text-muted">
+          This is your first card with images and styles!
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      </div>
     </div>
   );
-}
+};
 
-export default App;
+export default WelcomeCard;
